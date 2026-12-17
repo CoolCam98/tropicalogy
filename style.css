@@ -1611,3 +1611,5 @@ a.contact-detail__value:hover {
     font-size: 1rem;
   }
 }
+/* Keep linked sections clear of the sticky header */
+#specialty, #gifting { scroll-margin-top: 220px; }
